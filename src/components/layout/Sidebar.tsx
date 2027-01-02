@@ -44,12 +44,7 @@ export function Sidebar({ hidden = false }: SidebarProps) {
                   to={to}
                   end={to === "/"}
                   aria-label={label}
-                  className={({ isActive }) =>
-                    cn(
-                      "flex h-9 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground",
-                      isActive && "bg-accent text-accent-foreground",
-                    )
-                  }
+                  className="flex h-9 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground aria-[current=page]:bg-accent aria-[current=page]:text-accent-foreground"
                 >
                   <Icon className="h-4 w-4 shrink-0" />
                 </NavLink>

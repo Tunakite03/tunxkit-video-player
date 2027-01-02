@@ -321,7 +321,7 @@ export function Player({ fullscreenTargetRef, active, className }: PlayerProps) 
     <div
       ref={wrapperRef}
       className={cn(
-        "group relative flex h-full w-full items-center justify-center overflow-hidden bg-black",
+        "group relative flex h-full w-full items-center justify-center overflow-hidden bg-black outline-none",
         track && !controlsVisible && "cursor-none",
         className,
       )}

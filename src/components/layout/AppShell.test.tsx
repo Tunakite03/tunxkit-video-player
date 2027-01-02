@@ -68,6 +68,17 @@ describe("AppShell", () => {
     expect(mounts.count).toBe(1);
   });
 
+  it("renders centered sidebar nav links with active aria-current inside tooltips", async () => {
+    renderShell("/");
+    await screen.findByText("home");
+    const home = screen.getByRole("link", { name: "Home" });
+    expect(home.classList.contains("flex")).toBe(true);
+    expect(home.classList.contains("items-center")).toBe(true);
+    expect(home.classList.contains("justify-center")).toBe(true);
+    expect(home.getAttribute("aria-current")).toBe("page");
+    expect(home.className).not.toContain("=>");
+  });
+
   it("contains a player that fails to render, leaving the rest of the app usable", async () => {
     vi.spyOn(console, "error").mockImplementation(() => {});
     mounts.fail = true;

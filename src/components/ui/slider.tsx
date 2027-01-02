@@ -40,7 +40,7 @@ export const Slider = React.forwardRef<React.ElementRef<typeof SliderPrimitive.R
         </SliderPrimitive.Track>
         <SliderPrimitive.Thumb
           className={cn(
-            "block rounded-full border-2 border-primary bg-background shadow ring-offset-background transition-[transform,opacity] hover:scale-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 disabled:pointer-events-none disabled:opacity-50",
+            "block rounded-full border-2 border-primary bg-background shadow transition-[transform,opacity] hover:scale-110 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50",
             thumbSize,
             thumbClassName,
           )}
